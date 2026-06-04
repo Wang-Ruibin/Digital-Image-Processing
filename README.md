@@ -75,7 +75,3 @@ python 6+7-7.py
 ├── 图像转置.py                                   # 图像转置
 └── README.md                                    # 项目说明
 ```
-
-## License
-
-MIT
